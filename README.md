@@ -74,17 +74,17 @@ DB_PORT=3306
 DB_USERNAME=root
 DB_PASSWORD=
 DB_NAME=parcial_eventos_db
-DB_SYNC=true
-DB_LOGGING=false
+DB_SYNC=
+DB_LOGGING=
 
 # Autenticación JWT
 JWT_SECRET=cambia_esta_clave_secreta_en_produccion
-JWT_EXPIRES_IN=1d
+JWT_EXPIRES_IN=1h
 
 # Semilla de administrador inicial
-ADMIN_NOMBRE=Administrador
+ADMIN_NOMBRE=
 ADMIN_EMAIL=admin@eventos.com
-ADMIN_PASSWORD=Admin123456
+ADMIN_PASSWORD=
 ```
 
 > Al iniciar la aplicación, si no existe ningún usuario con rol `ADMIN`, se creará automáticamente el administrador inicial usando `ADMIN_NOMBRE`, `ADMIN_EMAIL` y `ADMIN_PASSWORD` para que puedas iniciar sesión en `POST /api/auth/login`.
